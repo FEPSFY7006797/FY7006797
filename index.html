@@ -1,9 +1,9 @@
-<!D<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Conference Paper: How Power Systems Will Drive 600+ km/h Trains</title>
+  <title>Conference Paper: How power systems will drive 600+ km/h trains</title>
   
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
@@ -260,13 +260,6 @@
       margin-bottom: 18px;
     }
 
-    h4 {
-      margin-top: 24px;
-      color: var(--accent);
-      font-size: 18px;
-      font-weight: 600;
-    }
-
     p {
       margin-bottom: 15px;
     }
@@ -387,8 +380,8 @@
     <div class="nav-links">
       <a href="#Abstract">Abstract</a>
       <a href="#Introduction">Introduction</a>
-      <a href="#Analysis-and-discussion">Analysis & Discussion</a>
-      <a href="#Charts">Data & Charts</a>
+      <a href="#Analysis-and-discussion">Analysis and discussion</a>
+      <a href="#Charts">Google Charts</a>
       <a href="#References">References</a>
     </div>
     <button class="theme-btn" id="themeToggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
@@ -398,10 +391,10 @@
 
     <!-- Hero Header Card -->
     <header class="hero-card">
-      <img src="download.png" alt="Conference paper banner" class="hero-banner" onerror="this.style.display='none'">
+      <img src="download.png" alt="banner" class="hero-banner" onerror="this.style.display='none'">
       <div class="hero-content">
         <span class="badge">ENG0018 Computer Laboratory 2026/27 • Student URN: 7006797</span>
-        <h1>Conference Paper: The Future of Railway Power Systems and Why We Must Go Past 400 km/h</h1>
+        <h1>Conference paper: The future of railway power systems and why we must go past 400 km/h</h1>
         <p class="hero-meta">Department of Electrical and Electronic Engineering • University of Surrey</p>
       </div>
     </header>
@@ -410,7 +403,8 @@
     <section class="section-card" id="Abstract">
       <h3>Abstract</h3>
       <p>
-        Overhead wires and pantographs hit a hard physical limit at around 400 km/h due to friction, mechanical wear, electrical arcing, and wave propagation speeds. To break past 600 km/h, power delivery must switch to contactless energy systems and linear propulsion. This paper outlines the importance of increasing the speed of trains, how it can be done, and how long it will take.
+        Overhead wires and pantographs hit a hard physical limit at around 400km/h due to friction, mechanical wear, electrical arcing and wavve propagation speeds. TO break past 600km/h power delivery must switch to contactless energy systems and linear propulsion.
+        This paper outlines the importance of increasing the the speed of trains, how it can be done and how long it will take.
       </p>
     </section>
 
@@ -430,44 +424,52 @@
 
     <!-- Analysis and Discussion -->
     <section class="section-card" id="Analysis-and-discussion">
-      <h3>Analysis and Discussion</h3>
-
-      <h4>1. Why Wheel-on-Rail Systems Fail Past 400 km/h</h4>
+      <h3>Analysis and discussion</h3>
       <p>
-        <strong>Mechanical friction and thermal softening:</strong> Mechanical friction is the resistive force that opposes motion when two solid surfaces slide, rub, or press against each other. While this occurs at all speeds, approaching 400 km/h generates extreme localized temperatures at the tiny contact points between the pantograph's carbon strip and the copper wire. This heat softens both materials, causing them to wear away exponentially rather than steadily. Under high mechanical tension, a softened overhead wire can snap, bringing live high-voltage lines down across the track and halting the entire rail corridor for days (Cho and Park, 2016).
+        Firstly let us explain why wheel on rail systems dont work past 400 km/h in detail.
       </p>
       <p>
-        <strong>Aerodynamic uplift and electrical arcing:</strong> Aerodynamic uplift is the upward force created by fast-moving air flowing over and around a train's pantograph (Xu et al., 2025). This wind lift pushes the pantograph harder against the overhead wire, adding unintended force on top of its suspension springs. This causes excessive grinding and pushes the overhead wire out of alignment. When the wire rebounds, air gaps open between the pantograph and the wire, forcing electricity to jump across as high-heat plasma arcs that melt the metal and disrupt power delivery.
+        Reason number 1: Mechanical friction. 
+        Mechanical friction is the resistive force that opposes motion when two solid surfaces slide, rub, or press against each other.
+        This happens at all speeds however when we start to approach 400 km/h the sliding speed generates extreme localized temperatures at the small contact points. This softens the wire and the contact strip causing them to wear away exponentially rather than steadily.
+        This can cause the wires to snap and causing the live voltage lines across the track to fall which would halt the entire rail line for days (Cho and Park, 2016).
       </p>
-
-      <h4>2. Contactless Energy Transfer and Linear Propulsion</h4>
       <p>
-        Overcoming the 400 km/h ceiling requires replacing physical current collection and rotary traction with contactless energy transfer and linear propulsion:
+        Another reason wheel on rail systems dont work is because of aerodynamic uplift.
+        Aerodynamic uplift is the upwards force created by fast moving air flowing over and around a train's pantograph (Xu et al., 2025). 
+        This pushes the pantograph against the overhead power wire, adding extra unintended force on top of the springs.
+        This causes the pantograph to grind against the wire wearing both components down.
+        It also pushes the overhead wire out of shape causing a gap between the pantograph and the wire. THis causes destructive electricity to jump through the air and melt the metal (Xu et al., 2025).
       </p>
-      <ul>
-        <li><strong>Contactless energy transfer:</strong> Also known as inductive power transfer, this supplies electrical power to a moving train without physical wires or sliding contacts. Electrical coils embedded in the guideway generate a magnetic field that induces an electric current inside matching coils mounted on the train, transferring power safely across an air gap (Central Japan Railway Company, n.d.).</li>
-        <li><strong>Linear propulsion systems:</strong> A linear motor is an electric motor laid out flat along the guideway rather than wrapped in a circle to spin wheels or axles. Electromagnetic coils in the track and on the train push and pull against each other in a straight line, generating thrust without wheel-to-rail friction (Yan, 2008).</li>
-      </ul>
       <p>
-        Magnetic levitation (maglev) combines both technologies by replacing mechanical wheels and overhead lines with three electromagnetic functions (He, Rote and Coffey, 1994; Yan, 2008):
+        SO we have pointed out why wheel on track systems cannot work past 400 km/h but what is a viable alternative?
+        The future of railway is contactless energy transfer/ linear propulstion systems.
+        Contactless energy transfer (also known as wireless or inductive power transfer) is a method of supplying electrical power to a moving train without any physical wires, sliding bars, or touching parts. Instead of a roof arm rubbing against an overhead cable, electrical coils embedded in the track generate a magnetic field that induces an electric current inside matching coils mounted under the train—transferring power safely across an open air gap (Central Japan Railway Company, n.d.).
+        A linear propulsion system is an electric motor laid out flat along the guideway rather than wrapped in a circle to spin wheels or axles. Instead of using rotary motion and wheel-to-rail friction to pull a train forward, electromagnetic coils in the track and on the train push and pull against each other directly in a straight line—creating forward thrust without any moving drivetrain parts or physical contact with the track (Yan, 2008).
+      </p>
+      <p>
+        An example of the use of both of these systems is maglev.
+        Maglev replaces mechanical parts of a normal train system with 3 functions (He, Rote and Coffey, 1994; Yan, 2008):
       </p>
       <ol>
-        <li><strong>Levitation:</strong> Electromagnets on the train and guideway attract or repel each other, lifting the train 1 to 10 centimetres into the air so there is zero rolling friction.</li>
-        <li><strong>Guidance:</strong> Side-mounted magnets keep the train centred inside the U-shaped guideway so it never scrapes the walls.</li>
-        <li><strong>Propulsion:</strong> Coils along the track switch polarity rapidly, creating a travelling magnetic wave that pulls and pushes the train forward.</li>
+        <li>Levitation : Electromagnets on the train either attract or repel eachother lifting the train 1 to 10 centimeters in the air so there is 0 rolling friction.</li>
+        <li>Guidance : side magnets keep the train in the center of the track so it never scrapes the walls</li>
+        <li>Propulsion : coils along the track switch polarity rapidly, this creates a travelling wave that pulls the front of the train forward.</li>
       </ol>
       <p>
-        Real-world systems such as Japan's SCMaglev (which reached a world-record 603 km/h using electrodynamic suspension) and the commercial Shanghai Maglev (operating up to 431 km/h using electromagnetic suspension) prove that removing physical contact eliminates mechanical wear during cruising and leaves aerodynamic drag as the primary resistance (Matthews, 2021; Hages, 2018). The main trade-off is upfront infrastructure cost: while ongoing maintenance is much lower, building dedicated guideways packed with copper coils and power electronics is significantly more expensive than laying conventional steel tracks.
+        Maglev trains can go past 600 km/h as aerodynamic drag is the only resistance left (Matthews, 2021; Hages, 2018).
+        Near 0 mechanical wear during cruising because nothing is physically touching.
+        Quiet and smooth rides.
+        Maglev is better than conventional wheel on track systems however there are some drawbacks.
+        While maintenance costs are much lower once built the initial construction is far more expensive.
       </p>
-
-      <h4>3. Benefits of Going Past 400 km/h and Commercial Timeline</h4>
       <p>
-        Pushing operational rail speeds beyond 400 km/h delivers two major strategic advantages:
+        WHy is going past 400 km/h benecfcial.
       </p>
-      <ul>
-        <li><strong>Replacing short- and medium-haul flights:</strong> At 600+ km/h, trains beat short-haul aircraft on total door-to-door travel time over distances up to 1,500 km because rail stations sit directly in city centres rather than remote airports, avoiding security queues, early check-in, and boarding delays.</li>
-        <li><strong>Cutting transport carbon emissions:</strong> Short-haul flights burn a disproportionate amount of jet fuel during takeoff and climb, and commercial airliners cannot rely on heavy batteries for long-range flight. Electric trains draw power directly from the electricity grid, cutting emissions per passenger by roughly 80–90% compared to flying (European Environment Agency, 2021).</li>
-      </ul>
+      <ol>
+        <li>Replacing short and medium haul flights. At higher speeds people are able to travel further in shorter times making it more viable to take a train to a different country rather than a plane. It also beats out planes on door to door travel times when you factor in in airport security, early check in and boarding queues. Also trains would sit in city centers rather than out of town airports.</li>
+        <li>cutting transport carbon emissions: Short haul flights burn massive amounts of fuel just taking of and climbing. They also cant carry batteries as they are too heavy for commercial planes. Electric trains run directly of the power grid which can come from renewable energy, ctting emissions per passengger by 80=90% (European Environment Agency, 2021).</li>
+      </ol>
 
       <!-- Interactive Door-to-Door Travel Time Calculator -->
       <div class="sim-box">
@@ -495,16 +497,11 @@
           *Includes city-center terminal boarding (30 min for Maglev vs. 180 min airport transit, security, boarding & baggage claim for aviation).
         </p>
       </div>
-
-      <p>
-        <strong>Rollout timeline:</strong> While 600+ km/h maglev technology is already proven on test tracks, commercial deployment requires multi-decade civil engineering projects. Dedicated corridors—such as Japan's Chūō Shinkansen SCMaglev line between Tokyo and Nagoya—demonstrate that full commercial rollout of 500–600 km/h intercity networks will span the late 2020s through the 2030s as tunnelling, grid upgrades, and guideway construction are completed (Central Japan Railway Company, n.d.; Matthews, 2021).
-      </p>
     </section>
 
     <!-- Google Charts Section -->
     <section class="section-card" id="Charts">
-      <h3>Data and Charts</h3>
-      <p>Visual comparison of maximum operational/test speeds and per-passenger carbon footprint across transit technologies:</p>
+      <h3>Google Charts</h3>
       <div class="chart-grid">
         <div class="chart-box">
           <div id="speed_chart_div"></div>
@@ -588,32 +585,3 @@
 
 </body>
 </html>
-    /* Interactive Simulator Box */
-    .sim-box {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: 8px;
-      padding: 20px 24px;
-      margin: 22px 0;
-    }
-
-    .sim-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .sim-title {
-      font-weight: 700;
-      font-size: 16px;
-      color: var(--primary);
-    }
-
-    .slider {
-      width: 100%;
-      margin: 10px 0 18px 0;
-      cursor: pointer;
