@@ -318,3 +318,475 @@
 
     .slider {
       width: 100%;
+      margin: 10px 0 18px 0;
+      cursor: pointer;
+      accent-color: #0284c7;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .metric-tile {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+
+    .metric-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .metric-value {
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    /* Charts */
+
+    .chart-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    .chart-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      background: var(--bg-card);
+      min-width: 0;
+    }
+
+    /* References */
+
+    .references p {
+      padding-left: 30px;
+      text-indent: -30px;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+    }
+
+    /* Footer & Verify Button */
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      padding: 10px 0 40px 0;
+    }
+
+    .verify-btn {
+      display: inline-block;
+      margin: 10px auto 0 auto;
+      padding: 8px 16px;
+      background-color: var(--bg-card);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    .verify-btn:hover {
+      background-color: var(--bg-subtle);
+      border-color: var(--accent);
+    }
+
+    @media (max-width: 600px) {
+      .section-card, .hero-content {
+        padding: 20px;
+      }
+
+      .chart-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+
+    <header class="hero-card">
+      <img src="download.png" alt="Railway banner"
+           class="hero-banner"
+           onerror="this.style.display='none'">
+
+      <div class="hero-content">
+        <span class="badge">
+          ENG0018 Computer Laboratory 2026/27 • Student URN: 7006797
+        </span>
+
+        <h1>
+          Conference paper: The future of railway power systems and why we must go past 400 km/h
+        </h1>
+
+        <p class="hero-meta" id="totalWordCount">Calculating word count...</p>
+      </div>
+    </header>
+
+    <!-- Abstract -->
+
+    <section class="section-card" id="Abstract">
+      <h3>Abstract</h3>
+
+      <p>
+        Overhead wires and pantographs hit a hard physical limit at around
+        400km/h due to friction, mechanical wear, electrical arcing and wave
+        propagation speeds. To break past 600km/h power delivery must switch
+        to contactless energy systems and linear propulsion.
+        This paper outlines the importance of increasing the speed of trains,
+        how it can be done and how long it will take.
+      </p>
+    </section>
+
+    <!-- Introduction -->
+
+    <section class="section-card" id="Introduction">
+      <h3>Introduction</h3>
+
+      <div id="Introduction_InText">
+        <p>
+          High-speed rail has transformed long-distance travel, yet standard
+          steel-wheel trains hit a hard physical limit around 400 km/h
+          (Cho and Park, 2016). At these speeds, the sliding connection between
+          a train’s roof collector (pantograph) and the overhead power wire
+          breaks down. Friction rapidly wears down parts, upward wind force and
+          wire vibrations break contact to cause destructive electrical arcing
+          (Xu et al., 2025), and the train approaches the natural wave speed of
+          the wire itself, triggering violent shaking.
+        </p>
+
+        <p>
+          Breaking past this 400 km/h barrier to reach operational speeds over
+          600 km/h requires abandoning physical power wires and traditional
+          spinning motors altogether (Central Japan Railway Company, n.d.;
+          He, Rote and Coffey, 1994). Instead, ultra-high-speed trains must rely
+          on contactless energy transfer and linear propulsion—using magnetic
+          levitation systems paired with linear motors to push the train forward
+          without touching a track or wire.
+        </p>
+
+        <p>
+          Reaching 600+ km/h with electric trains provides a clean,
+          high-capacity alternative to short-haul flights between major cities
+          (European Environment Agency, 2021). This paper explains why pushing
+          past the 400 km/h speed limit matters, examines the contactless power
+          and propulsion systems needed to achieve it, and outlines a realistic
+          timeline for commercial rollout.
+        </p>
+      </div>
+    </section>
+
+    <!-- Analysis and Discussion -->
+
+    <section class="section-card" id="Analysis-and-discussion">
+      <h3>Analysis and discussion</h3>
+
+      <div id="Analysis_InText">
+        <p>
+          Firstly let us explain why wheel on rail systems dont work past
+          400 km/h in detail.
+        </p>
+
+        <p>
+          Reason number 1: Mechanical friction.
+          Mechanical friction is the resistive force that opposes motion when
+          two solid surfaces slide, rub, or press against each other.
+          This happens at all speeds however when we start to approach
+          400 km/h the sliding speed generates extreme localized temperatures
+          at the small contact points. This softens the wire and the contact
+          strip causing them to wear away exponentially rather than steadily.
+          This can cause the wires to snap and causing the live voltage lines
+          across the track to fall which would halt the entire rail line for
+          days (Cho and Park, 2016).
+        </p>
+
+        <p>
+          Another reason wheel on rail systems dont work is because of
+          aerodynamic uplift.
+          Aerodynamic uplift is the upwards force created by fast moving air
+          flowing over and around a train's pantograph (Xu et al., 2025).
+          This pushes the pantograph against the overhead power wire, adding
+          extra unintended force on top of the springs.
+          This causes the pantograph to grind against the wire wearing both
+          components down.
+          It also pushes the overhead wire out of shape causing a gap between
+          the pantograph and the wire. This causes destructive electricity to
+          jump through the air and melt the metal (Xu et al., 2025).
+        </p>
+
+        <p>
+          So we have pointed out why wheel on track systems cannot work past
+          400 km/h but what is a viable alternative?
+          The future of railway is contactless energy transfer/linear
+          propulsion systems.
+          Contactless energy transfer (also known as wireless or inductive
+          power transfer) is a method of supplying electrical power to a moving
+          train without any physical wires, sliding bars, or touching parts.
+          Instead of a roof arm rubbing against an overhead cable, electrical
+          coils embedded in the track generate a magnetic field that induces
+          an electric current inside matching coils mounted under the
+          train—transferring power safely across an open air gap
+          (Central Japan Railway Company, n.d.).
+          A linear propulsion system is an electric motor laid out flat along
+          the guideway rather than wrapped in a circle to spin wheels or axles.
+          Instead of using rotary motion and wheel-to-rail friction to pull a
+          train forward, electromagnetic coils in the track and on the train
+          push and pull against each other directly in a straight line—creating
+          forward thrust without any moving drivetrain parts or physical
+          contact with the track (Yan, 2008).
+        </p>
+
+        <p>
+          An example of the use of both of these systems is maglev.
+          Maglev replaces mechanical parts of a normal train system with
+          3 functions (He, Rote and Coffey, 1994; Yan, 2008):
+        </p>
+
+        <ol>
+          <li>
+            Levitation: Electromagnets on the train either attract or repel
+            each other lifting the train 1 to 10 centimeters in the air so
+            there is 0 rolling friction.
+          </li>
+          <li>
+            Guidance: side magnets keep the train in the center of the track
+            so it never scrapes the walls.
+          </li>
+          <li>
+            Propulsion: coils along the track switch polarity rapidly, this
+            creates a travelling wave that pulls the front of the train forward.
+          </li>
+        </ol>
+
+        <p>
+          Maglev trains can go past 600 km/h as aerodynamic drag is the only
+          resistance left (Matthews, 2021; Hages, 2018).
+          Near 0 mechanical wear during cruising because nothing is physically
+          touching.
+          Quiet and smooth rides.
+          Maglev is better than conventional wheel on track systems however
+          there are some drawbacks.
+          While maintenance costs are much lower once built the initial
+          construction is far more expensive.
+        </p>
+
+        <p>
+          Why is going past 400 km/h beneficial?
+        </p>
+
+        <ol>
+          <li>
+            Replacing short and medium haul flights. At higher speeds people
+            are able to travel further in shorter times making it more viable
+            to take a train to a different country rather than a plane.
+            It also beats out planes on door to door travel times when you
+            factor in airport security, early check in and boarding queues.
+            Also trains would sit in city centers rather than out of town
+            airports.
+          </li>
+
+          <li>
+            Cutting transport carbon emissions: Short haul flights burn
+            massive amounts of fuel just taking off and climbing.
+            They also cant carry batteries as they are too heavy for
+            commercial planes. Electric trains run directly off the power
+            grid which can come from renewable energy, cutting emissions
+            per passenger by 80-90% (European Environment Agency, 2021).
+          </li>
+        </ol>
+      </div>
+
+      <!-- Only interactive feature: Travel calculator -->
+
+      <div class="sim-box">
+
+        <div class="sim-header">
+          <span class="sim-title">
+            ✈️ vs 🚄 Door-to-Door Travel Time Calculator
+          </span>
+
+          <span>
+            Corridor Distance:
+            <strong id="distDisplay">800 km</strong>
+          </span>
+        </div>
+
+        <input
+          type="range"
+          min="300"
+          max="1500"
+          value="800"
+          step="50"
+          class="slider"
+          id="distSlider"
+          oninput="updateTravelSim()"
+        >
+
+        <div class="metrics-grid">
+
+          <div class="metric-tile">
+            <div class="metric-label">
+              600 km/h Maglev (Total)
+            </div>
+            <div class="metric-value" id="maglevTime"
+                 style="color: #0284c7;">
+              1h 50m
+            </div>
+          </div>
+
+          <div class="metric-tile">
+            <div class="metric-label">
+              Short-Haul Flight (Total)
+            </div>
+            <div class="metric-value" id="flightTime"
+                 style="color: #dc2626;">
+              3h 55m
+            </div>
+          </div>
+
+          <div class="metric-tile">
+            <div class="metric-label">
+              Time Saved by Maglev
+            </div>
+            <div class="metric-value" id="timeSaved"
+                 style="color: #059669;">
+              2h 05m
+            </div>
+          </div>
+
+        </div>
+
+        <p style="font-size: 12px; color: var(--text-muted); margin: 10px 0 0 0;">
+          *Includes city-center terminal boarding (30 min for Maglev vs.
+          180 min airport transit, security, boarding & baggage claim
+          for aviation).
+        </p>
+
+      </div>
+    </section>
+
+    <!-- Charts -->
+
+    <section class="section-card" id="Charts">
+      <h3>Charts</h3>
+
+      <div class="chart-grid">
+
+        <div class="chart-box">
+          <div id="speed_chart_div"></div>
+        </div>
+
+        <div class="chart-box">
+          <div id="emissions_chart_div"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- References -->
+
+    <section class="section-card" id="References">
+      <h3>References</h3>
+
+      <div class="references">
+
+        <p>
+          Central Japan Railway Company (n.d.)
+          <em>The principles of the superconducting maglev system (SCMAGLEV)</em>.
+          Tokyo: Central Japan Railway Company. Available at:
+          https://global.jr-central.co.jp/en/company/_pdf/superconducting_maglev.pdf
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          Cho, C.J. and Park, Y. (2016)
+          'New monitoring technologies for overhead contact line at
+          400 km/h', <em>Engineering</em>, 2(3), pp. 360–365.
+          Available at:
+          https://www.engineering.org.cn/engi/EN/10.1016/J.ENG.2016.03.016
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          European Environment Agency (2021)
+          <em>Transport and environment report 2020: Train or plane?</em>
+          EEA Report No 19/2020. Luxembourg: Publications Office of the
+          European Union. Available at:
+          https://www.eea.europa.eu/en/analysis/publications/transport-and-environment-report-2020
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          Hages, N. (2018)
+          <em>Superconductive levitation and propulsion coils of the SCMAGLEV</em>.
+          Pittsburgh, PA: University of Pittsburgh. Available at:
+          https://sites.pitt.edu/~budny/papers/8151.pdf
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          He, J.L., Rote, D.M. and Coffey, H.T. (1994)
+          <em>Study of Japanese electrodynamic-suspension maglev systems</em>.
+          Argonne, IL: Argonne National Laboratory (Report No. ANL/ESD/TM-60).
+          Available at: https://doi.org/10.2172/10150166
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          Matthews, S. (2021) 'Maglev', <em>Quest</em>, 17(3),
+          pp. 24–27. Available at:
+          https://journals.co.za/doi/pdf/10.10520/ejc-quest-v17-n3-a9
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          Xu, Z., Zhang, H., Wang, W. and Lin, G. (2025)
+          'Influence of high-speed flow on aerodynamic lift of pantograph
+          at 400 km/h', <em>Infrastructures</em>, 10(7), 188.
+          Available at: https://doi.org/10.3390/infrastructures10070188
+          (Accessed: 28 November 2026).
+        </p>
+
+        <p>
+          Yan, L. (2008)
+          'Development and application of the maglev transportation system',
+          <em>IEEE Transactions on Applied Superconductivity</em>,
+          18(2), pp. 92–99. Available at:
+          https://doi.org/10.1109/TASC.2008.922239
+          (Accessed: 28 November 2026).
+        </p>
+
+      </div>
+    </section>
+
+    <!-- Footer with GitHub Last Updated Time -->
+
+    <footer>
+      <hr style="border: 0; border-top: 1px solid var(--border); margin-bottom: 18px;">
+      <div id="last-updated">Loading last update time...</div>
+      <button onclick="verifyLastUpdatedTime()" class="verify-btn">
+        Verify Last Modified Time
+      </button>
+    </footer>
+
+  </div>
+
+</body>
+</html>
